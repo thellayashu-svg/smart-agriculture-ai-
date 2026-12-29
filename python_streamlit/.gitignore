@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Local SQLite database and logs
+data/*.db
+data/*.db-wal
+data/*.db-shm
+*.log
+
+# Secrets and environment files
+.env
+.streamlit/secrets.toml
+
+# Large trained model binaries and datasets
+models/*.keras
+models/*.h5
+models/*.joblib
+data/plant_leaves/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
